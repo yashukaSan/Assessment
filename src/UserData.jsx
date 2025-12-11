@@ -109,7 +109,7 @@ export function UserData() {
         <input 
           type="text" 
           id="searchBar" 
-          className="text-center transform hover:scale-[1.1] p-2 border rounded" 
+          className="text-center transform hover:scale-[1.1] hover:bg-gray-400 hover:text-red-800 text-gray-700 p-2 border rounded" 
           placeholder="Type to Search"
           value={searchValue}
           onChange={(e) => setSearchValue(e.target.value)}
